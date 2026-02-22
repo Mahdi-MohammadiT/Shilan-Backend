@@ -1,0 +1,39 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+config.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build output
+/dist/
+/build/
+
+# Coverage reports
+coverage/
+
+# Misc
+*.swp
+*.swo
+
+# Public uploads (if any, adjust as needed)
+Public/uploads/
+
+# IDE files
+.idea/
+.vscode/
+
+# Optional: Ignore test output
+/test-output/
+
